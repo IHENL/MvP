@@ -62,9 +62,7 @@ python keyframe_3dhp.py -c_f checkpoint/3dhp/keyframe -gpu 0 --nolog
 python displacement_3dhp.py -c_f checkpoint/3dhp/keyframe -c_d checkpoint/3dhp/displacement -gpu 0 --nolog
 ```
 
-### Pretrained Models
-[Baidu Netdisk](https://pan.baidu.com/s/1V4PZjg_196eUiz-jct4zjA?pwd=kumq)
-[Google Drive](https://drive.google.com/drive/folders/1bT1IFeblIiXw3QmIzcOFqFyiIQBuPn-2?usp=drive_link)
+
 
 ## Reference
 ```
