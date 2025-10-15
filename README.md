@@ -1,6 +1,6 @@
-# HyperDiff: Hypergraph Guided Diffusion Model for 3D Human Pose Estimation
+# MvP: Learning Motion Prior for Diffusion-Based 3D Human Pose Estimation
 
-The PyTorch implementation for ["HyperDiff: Hypergraph Guided Diffusion Model for 3D Human Pose Estimation"](https://arxiv.org/abs/2508.14431) .
+The PyTorch implementation for ["MvP: Learning Motion Prior for Diffusion-Based 3D Human Pose Estimation"].
 <p align="center"><img src="fig/overview.png", width="600" alt="" /></p>
 <p align="center"><img src="fig/demo.gif", width="600"  alt="" /></p>
 
